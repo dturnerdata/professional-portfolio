@@ -22,7 +22,19 @@ Data Analysis
 Featured Projects
 
 Coming soon! I’m currently developing practical projects that demonstrate my analytical, technical, and business problem-solving skills.
+Portfolio Projects
+01. Business Performance & Sales Analysis
+Coming soon
+02. Business Analytics Case Study
+Coming soon
+03. Marketing Analytics Dashboard
+Coming soon
+04. Revenue Operations Analysis
+Coming soon
+Tools & Platforms
+Microsoft Excel | Salesforce | GitHub
 
+This portfolio showcases my continued development in analytics, reporting, and business strategy.
 Tools
 
 Microsoft Excel | Salesforce | GitHub
