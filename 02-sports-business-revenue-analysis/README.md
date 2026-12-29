@@ -17,6 +17,7 @@ Key Business Questions
 * How much revenue is generated through sponsorships?
 * What are the organization’s major operating expenses?
 * What opportunities exist to improve profitability?
+  
 Tools & Skills
 
 * Microsoft Excel
