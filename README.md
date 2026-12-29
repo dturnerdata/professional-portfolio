@@ -24,7 +24,15 @@ Featured Projects
 Coming soon! I’m currently developing practical projects that demonstrate my analytical, technical, and business problem-solving skills.
 Portfolio Projects
 01. Business Performance & Sales Analysis
-Coming soon
+Completed
+An Excel-based business performance analysis using fictional retail sales data.
+* Analyzed revenue, costs, and profitability.
+* Built product and regional PivotTables.
+* Created an executive performance dashboard.
+* Developed business insights and recommendations.
+  
+[./01-excel-data-analysis/]View Project 01
+
 02. Business Analytics Case Study
 Coming soon
 03. Marketing Analytics Dashboard
