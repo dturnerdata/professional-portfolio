@@ -12,7 +12,7 @@ Business Questions
 * Which products have the highest profit margins?
 * Which regions contribute the most revenue?
 * What opportunities exist to improve business performance?
-  
+
 Tools & Skills
 
 * Microsoft Excel
