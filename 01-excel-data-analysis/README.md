@@ -2,32 +2,65 @@ Project 01: Business Performance & Sales Analysis
 
 Project Overview
 
-This project explores business sales and financial performance using Microsoft Excel.
-The objective is to analyze revenue, expenses, profitability, and sales trends to identify opportunities for business improvement.
+This project analyzes fictional sales transaction data for Emerald Retail Co. using Microsoft Excel.
 
-Business Scenario
-
-A fictional retail company wants to understand its financial performance and identify which products and regions contribute most to its revenue.
+The objective was to evaluate business performance, identify revenue and profitability patterns, and develop actionable recommendations using spreadsheet analysis and visualization.
 
 Business Questions
 
-1. What is the company’s total revenue?
-2. Which products generate the most revenue?
-3. Which regions perform best?
-4. What are the company’s total expenses?
-5. What is the overall profit margin?
-6. What recommendations could improve business performance?
+* Which products generate the most revenue?
+* Which products have the highest profit margins?
+* Which regions contribute the most revenue?
+* What opportunities exist to improve business performance?
+  
+Tools & Skills
+
+* Microsoft Excel
+* Excel formulas
+* PivotTables
+* Data analysis
+* Data visualization
+* Business reporting
+* Dashboard development
+
+Analysis Performed
+
+* Calculated revenue, total costs, gross profit, and profit margin.
+* Analyzed product performance.
+* Compared regional sales performance.
+* Created product and regional revenue charts.
+* Developed an executive dashboard.
+* Identified business insights and recommendations.
+  
+Key Findings
+
+* Top Revenue Product: Laptop — $8,500.
+* Top Revenue Region: South — $6,260.
+* Highest Profit Margin: Keyboard — approximately 55.56%.
+* Lowest Revenue Region: West — $2,160.
+* Total Revenue: $14,345.
+* Total Gross Profit: $4,945.
+* Overall Profit Margin: 34.47%.
+  
+Business Recommendations
+
+1. Evaluate opportunities to increase laptop sales.
+2. Explore strategies to grow keyboard sales due to their higher profit margin.
+3. Investigate the West region’s lower revenue performance.
+4. Continue monitoring revenue, costs, and profitability across products and regions.
    
-Tools
-*Microsoft Excel
-*PivotTables
-*Excel formulas
-*Charts and dashboards
+Project Limitations
+
+This analysis uses a fictional dataset containing 10 transactions from January and February 2026. Findings are illustrative and should not be interpreted as established long-term business trends.
 
 Deliverables
-*Cleaned business dataset
-*Financial analysis
-*Interactive dashboard
-*Business insights and recommendations
 
-Project Status: In Progress
+* Excel business performance analysis workbook.
+* Product performance analysis.
+* Regional performance analysis.
+* Executive dashboard.
+* Business insights and recommendations.
+  
+Project Status
+
+COMPLETED
