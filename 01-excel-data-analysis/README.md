@@ -54,7 +54,7 @@ Project Limitations
 This analysis uses a fictional dataset containing 10 transactions from January and February 2026. Findings are illustrative and should not be interpreted as established long-term business trends.
 
 Deliverables
-- [View Executive Dashboard (PDF)](./Executive_Business_Performance_Analysis.pdf)
+- [View Executive Dashboard (PDF)](./Emerald_Business_Performance_Analysis.pdf)
 - [View Excel Analysis Workbook](./Emerald_Business_Performance_Analysis.xlsx)
 
 * Excel business performance analysis workbook.
