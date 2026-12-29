@@ -31,7 +31,7 @@ An Excel-based business performance analysis using fictional retail sales data.
 * Created an executive performance dashboard.
 * Developed business insights and recommendations.
   
-[./01-excel-data-analysis/]View Project 01
+[./01-excel-data-analysis/] View Project 01
 
 02. Business Analytics Case Study
 Coming soon
