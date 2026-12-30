@@ -57,11 +57,6 @@ Deliverables
 - [View Executive Dashboard (PDF)](./Emerald_Business_Performance_Analysis.pdf)
 - [View Excel Analysis Workbook](./Emerald_Business_Performance_Analysis.xlsx)
 
-* Excel business performance analysis workbook.
-* Product performance analysis.
-* Regional performance analysis.
-* Executive dashboard.
-* Business insights and recommendations.
   
 Project Status
 
