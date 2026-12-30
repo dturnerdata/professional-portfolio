@@ -6,19 +6,21 @@ I enjoy using data to understand business performance, identify trends, improve 
 
 Professional Interests
 
-Business Analytics
-Marketing Analytics
-Revenue Operations
-Financial and Project Reporting
-Business Process Improvement
+* Business Analytics
+* Marketing Analytics
+* Revenue Operations
+* Financial and Project Reporting
+* Business Process Improvement
+  
 Technical Skills
 
-Microsoft Excel
-PivotTables
-XLOOKUP / VLOOKUP
-Data Visualization
-Salesforce Reporting
-Data Analysis
+* Microsoft Excel
+* PivotTables
+* XLOOKUP / VLOOKUP
+* Data Visualization
+* Salesforce Reporting
+* Data Analysis
+  
 Featured Projects
 
 Coming soon! I’m currently developing practical projects that demonstrate my analytical, technical, and business problem-solving skills.
@@ -43,6 +45,7 @@ Tools & Platforms
 Microsoft Excel | Salesforce | GitHub
 
 This portfolio showcases my continued development in analytics, reporting, and business strategy.
+
 Tools
 
 Microsoft Excel | Salesforce | GitHub
